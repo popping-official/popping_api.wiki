@@ -1,1 +1,13 @@
-Welcome to the popping_api wiki!
+POPPING WIKI
+===
+## 소개
+안녕하세요, POPPING WIKI에 오신걸 환영합니다.
+
+해당 WIKI는 기능정의서와 API 명세서, DATABASE ERD를 소개하고 있습니다.
+
+## 목차
+- [프로젝트 개요](프로젝트-개요)
+- [시작하기](시작하기)
+- [기능 정의서](기능-정의서)
+- [API 문서](api-문서)
+- [기술 스택](기술-스택)
